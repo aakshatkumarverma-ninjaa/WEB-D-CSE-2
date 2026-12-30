@@ -39,16 +39,7 @@ h2 {
 .price { 
   font-weight: bold; 
   color: #007bff; 
-} 
-.footer{
-    margin-top: 20px;
-    text-align: center;
-    font-family: Arial, sans-serif;
 }
-.footer p {
-    margin: 4px 0;
-}
-
 @media (max-width: 1024px) { 
   .grid { 
     grid-template-columns: repeat(2, 1fr); 
