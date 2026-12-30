@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Facebook Clone – All 4 Pages Preview</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      background: #1c1e21;
+      color: #fff;
+      padding: 16px;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 16px;
+    }
+
+    header h1 {
+      font-size: 22px;
+      margin-bottom: 4px;
+    }
+
+    header p {
+      font-size: 13px;
+      color: #b0b3b8;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+    }
+
+    .frame-box {
+      background: #242526;
+      border-radius: 8px;
+      overflow: hidden;
+      border: 1px solid #3a3b3c;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .frame-title {
+      padding: 8px 12px;
+      font-size: 13px;
+      font-weight: bold;
+      background: #3a3b3c;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .frame-title a {
+      color: #4599ff;
+      text-decoration: none;
+      font-weight: normal;
+      font-size: 12px;
+    }
+
+    iframe {
+      width: 100%;
+      height: 450px;
+      border: none;
+      background: #f0f2f5;
+    }
+
+    @media (max-width: 900px) {
+      .grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Facebook Clone – All 4 Pages</h1>
+    <p>Live side-by-side preview of Login, Home Feed, Friends, and Profile pages</p>
+  </header>
+
+  <main class="grid">
+    <section class="frame-box">
+      <div class="frame-title">
+        <span>1. Login Page (login.html)</span>
+        <a href="login.html" target="_blank">Open full ↗</a>
+      </div>
+      <iframe src="login.html" title="Login Page"></iframe>
+    </section>
+
+    <section class="frame-box">
+      <div class="frame-title">
+        <span>2. Home Feed (index.html)</span>
+        <a href="index.html" target="_blank">Open full ↗</a>
+      </div>
+      <iframe src="index.html" title="Home Feed"></iframe>
+    </section>
+
+    <section class="frame-box">
+      <div class="frame-title">
+        <span>3. Friends Page (friends.html)</span>
+        <a href="friends.html" target="_blank">Open full ↗</a>
+      </div>
+      <iframe src="friends.html" title="Friends Page"></iframe>
+    </section>
+
+    <section class="frame-box">
+      <div class="frame-title">
+        <span>4. Profile Page (profile.html)</span>
+        <a href="profile.html" target="_blank">Open full ↗</a>
+      </div>
+      <iframe src="profile.html" title="Profile Page"></iframe>
+    </section>
+  </main>
+
+</body>
+</html>

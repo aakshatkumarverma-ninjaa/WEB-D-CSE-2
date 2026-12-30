@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Facebook – Home</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="nav-left">
+      <a href="index.html" class="logo">f</a>
+      <input type="text" class="search-box" placeholder="Search Facebook" />
+    </div>
+
+    <nav class="nav-center">
+      <a href="index.html" class="nav-link active">Home</a>
+      <a href="friends.html" class="nav-link">Friends</a>
+      <a href="profile.html" class="nav-link">Profile</a>
+      <a href="login.html" class="nav-link">Log Out</a>
+    </nav>
+
+    <div class="nav-right">
+      <a href="friends.html" class="icon-btn" title="Friends">👥</a>
+      <a href="profile.html" class="avatar-small" title="Profile">AK</a>
+    </div>
+  </header>
+
+  <div class="container">
+    <aside class="sidebar-left">
+      <a href="profile.html" class="side-item"><span class="avatar-small">AK</span> Akshat Verma</a>
+      <a href="friends.html" class="side-item">👥 Friends</a>
+      <a href="index.html" class="side-item">🏠 News Feed</a>
+      <a href="#" class="side-item">🔖 Saved</a>
+      <a href="login.html" class="side-item">🚪 Log Out</a>
+    </aside>
+
+    <main class="feed">
+      <section class="card create-post">
+        <div class="create-top">
+          <div class="avatar-small">AK</div>
+          <input type="text" placeholder="What's on your mind, Akshat?" />
+        </div>
+        <hr />
+        <div class="create-actions">
+          <button>🎥 Live video</button>
+          <button>🖼️ Photo/video</button>
+          <button>😊 Feeling</button>
+        </div>
+      </section>
+
+      <article class="card post">
+        <div class="post-header">
+          <div class="avatar-small">TC</div>
+          <div>
+            <h4>Tech Community</h4>
+            <p class="post-time">2 hrs ago · 🌐</p>
+          </div>
+        </div>
+        <p class="post-text">
+          Just wrapped up a 4-page responsive HTML &amp; CSS Facebook clone using Flexbox, CSS Grid, and shared stylesheets!
+        </p>
+        <div class="post-image-placeholder">
+          Featured Project Screenshot
+        </div>
+        <div class="post-stats">
+          <span>👍 128 Likes</span>
+          <span>24 Comments · 12 Shares</span>
+        </div>
+        <hr />
+        <div class="post-actions">
+          <button>👍 Like</button>
+          <button>💬 Comment</button>
+          <button>↗️ Share</button>
+        </div>
+      </article>
+    </main>
+
+    <aside class="sidebar-right">
+      <h4>Contacts</h4>
+      <div class="contact-item"><span class="dot"></span> Aarav Sharma</div>
+      <div class="contact-item"><span class="dot"></span> Priya Patel</div>
+      <div class="contact-item"><span class="dot"></span> Rohan Verma</div>
+      <div class="contact-item"><span class="dot"></span> Sneha Gupta</div>
+    </aside>
+  </div>
+
+</body>
+</html>
